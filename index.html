@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <div class="container">
+    
+    <div class="mainContent">
+      <header class="header">
+        <div class="logo">
+          <span class="icon">🌤️</span>
+          <h1>Weather App</h1>
+        </div>
+        <div class="search-wrapper" style="position: relative;">
+          <input type="text" class="search-input" placeholder="Search city..." />
+          
+        </div>
+              <div class="unit-toggle">
+          <button class="unit active">°F</button>
+          <button class="unit">°C</button>
+        </div>
+      </header>
+      <div class="loader"></div>
+      <section class="current-weather">
+        <p class="date">2nd Feb, Friday</p>
+        <h2 class="city">Madrid</h2>
+        <div class="temp">16°-1°</div>
+        <div class="weather-icon">⛅</div>
+      </section>
+  
+      <section class="today-forecast">
+        <h3>TODAY'S FORECAST</h3>
+        <div class="hourly">
+          <div class="hour">
+            <p>6:00 AM</p>
+            <img src="https://openweathermap.org/img/wn/02d.png" alt="">
+            <p>10°</p>
+          </div>
+          <div class="hour">
+              <p>6:00 AM</p>
+              <img src="https://openweathermap.org/img/wn/02d.png" alt="">
+              <p>10°</p>
+            </div>
+            <div class="hour">
+              <p>6:00 AM</p>
+              <img src="https://openweathermap.org/img/wn/02d.png" alt="">
+              <p>10°</p>
+            </div>
+            <div class="hour">
+              <p>6:00 AM</p>
+              <img src="https://openweathermap.org/img/wn/02d.png" alt="">
+              <p>10°</p>
+            </div>
+            <div class="hour">
+              <p>6:00 AM</p>
+              <img src="https://openweathermap.org/img/wn/02d.png" alt="">
+              <p>10°</p>
+            </div>
+            <div class="hour">
+              <p>6:00 AM</p>
+              <img src="https://openweathermap.org/img/wn/02d.png" alt="">
+              <p>10°</p>
+            </div>
+            <div class="hour">
+              <p>6:00 AM</p>
+              <img src="https://openweathermap.org/img/wn/02d.png" alt="">
+              <p>10°</p>
+            </div>
+            <div class="hour">
+              <p>6:00 AM</p>
+              <img src="https://openweathermap.org/img/wn/02d.png" alt="">
+              <p>10°</p>
+            </div>
+        </div>
+      </section>
+  
+      <section class="weather-details">
+        <h3>WEATHER DETAILS</h3>
+        <div class="details-grid">
+          <div class="detail">
+            <div class="icon"><img src="icons/sunrise.png" alt="Sunrise" /></div>
+            <p>Sunrise</p>
+            <span>8:18 am</span>
+          </div>
+          <div class="detail">
+            <div class="icon"><img src="icons/sunset.svg" alt="Sunset" /></div>
+            <p>Sunset</p>
+            <span>06:40 pm</span>
+          </div>
+          <div class="detail">
+            <div class="icon"><img src="icons/rain.svg" alt="Chance of rain" /></div>
+            <p>Chance of rain</p>
+            <span>72%</span>
+          </div>
+          <div class="detail">
+            <div class="icon"><img src="icons/wind.svg" alt="Wind" /></div>
+            <p>Wind</p>
+            <span>8 km/h</span>
+          </div>
+          <div class="detail">
+            <div class="icon"><img src="icons/uv.png" alt="UV index" /></div>
+            <p>UV index</p>
+            <span>2 of 10</span>
+          </div>
+          <div class="detail">
+            <div class="icon"><img src="icons/temp.png" alt="Feels like" /></div>
+            <p>Feels like</p>
+            <span>12°</span>
+          </div>
+        </div>
+      </section>
+  </div>
+  <div class="sideBar">
+    <section class="week-forecast">
+<h3>7 DAYS FORECAST</h3>
+<div class="week">
+<div class="day">
+<div>
+ <strong>3rd February</strong><br>
+ <span>Saturday</span>
+</div>
+<img src="icons/cloudy.png" alt="Partly Cloudy">
+<div>10° / 1°</div>
+</div>
+
+<div class="day">
+<div>
+ <strong>4th February</strong><br>
+ <span>Sunday</span>
+</div>
+<img src="icons/rainy.png" alt="Rainy">
+<div>11° / 2°</div>
+</div>
+
+<div class="day">
+<div>
+ <strong>5th February</strong><br>
+ <span>Monday</span>
+</div>
+<img src="icons/sunny.png" alt="Mostly Sunny">
+<div>11° / -2°</div>
+</div>
+
+<div class="day">
+<div>
+ <strong>6th February</strong><br>
+ <span>Tuesday</span>
+</div>
+<img src="icons/cloudy.png" alt="Partly Cloudy">
+<div>12° / 0°</div>
+</div>
+
+<div class="day">
+<div>
+ <strong>7th February</strong><br>
+ <span>Wednesday</span>
+</div>
+<img src="icons/cloudy.png" alt="Partly Cloudy">
+<div>12° / -1°</div>
+</div>
+
+<div class="day">
+<div>
+ <strong>8th February</strong><br>
+ <span>Thursday</span>
+</div>
+<img src="icons/sunny.png" alt="Mostly Sunny">
+<div>15° / 0°</div>
+</div>
+
+<div class="day">
+<div>
+ <strong>9th February</strong><br>
+ <span>Friday</span>
+</div>
+<img src="icons/cloudy.png" alt="Partly Cloudy">
+<div>15° / 1°</div>
+</div>
+</div>
+</section>
+
+ </div>
+  <script src="test.js"></script>
+</body>
+</html>

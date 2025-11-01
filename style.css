@@ -1,0 +1,287 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f5f5f7;
+  color: #333;
+  padding: 1rem;
+}
+
+/* loader */
+.loader {
+  height: 80px;
+  aspect-ratio: 1;
+  box-sizing: border-box;
+  position: relative;
+  mask: 
+    radial-gradient(#0000 47%,#000 48% 71%,#0000 72%) exclude,
+    conic-gradient(#000 0 0) no-clip;
+  animation: l11 1.5s linear infinite;
+  display: none;
+}
+.loader:before {
+  content: "";
+  position: absolute;
+  inset: 0 35% 70%;
+  border-radius: 50%;
+  background: #000;
+  filter: blur(15px);
+}
+@keyframes l11 {
+  to {rotate: 1turn}
+}
+.container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.mainContent {
+  flex: 3;
+  min-width: 300px;
+}
+.sideBar {
+  flex: 1;
+  min-width: 250px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.search-input {
+  flex: 1;
+  width: 600px;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #e9ecf8;
+  font-size: 1rem;
+}
+.suggestions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: white;
+  border: 1px solid #ccc;
+  z-index: 10;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.suggestion {
+  padding: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+}
+
+.suggestion:hover {
+  background-color: #f9f9f9;
+}
+
+.suggestion-content {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+}
+
+.weather-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.clear-all {
+  margin-left: 530px; 
+  background: none;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.delete-icon {
+  cursor: pointer;
+  font-size: 18px;
+}
+.no-result {
+  padding: 8px;
+  color: #888;
+}
+
+.unit-toggle {
+  display: flex;
+  gap: 10px;
+}
+
+
+.unit {
+  border: none;
+  background: #e9ecf8;
+  padding: 0.5rem 1rem;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.unit.active {
+  background: #3f51b5;
+  color: white;
+}
+
+.current-weather {
+  text-align: center;
+  background: white;
+  padding: 1rem;
+  margin: 10px;
+  border-radius: 20px;
+}
+
+.temp {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 0.5rem 0;
+}
+
+.weather-icon img {
+  width: 80px;
+}
+.today-forecast {
+  background: #edf0fb;
+  border-radius: 20px;
+  padding: 1rem;
+  overflow-y: hidden;
+}
+
+.today-forecast h3 {
+  margin-bottom: 1rem;
+}
+
+.hourly {
+  display: flex;
+  gap: 10px;
+  overflow-x: scroll;       
+  -ms-overflow-style: none;   
+  scrollbar-width: none;
+  
+}
+
+.hour {
+  background: white;
+  padding: 1rem;
+  border-radius: 16px;
+  text-align: center;
+  flex: 0 0 auto;
+}
+
+.hour img {
+  width: 40px;
+  height: 40px;
+}
+.weather-details {
+  background: #edf0fb;
+  border-radius: 20px;
+  padding: 1.5rem;
+  margin-top: 2rem;
+}
+
+.weather-details h3 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #555;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 3fr));
+  gap: 1rem;
+}
+
+.detail {
+  background: #fff;
+  border-radius: 16px;
+  padding: 1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.detail .icon img {
+  width: 24px;
+  height: 24px;
+}
+
+.detail p {
+  margin: 0;
+  font-size: 13px;
+  color: #666;
+}
+
+.detail span {
+  font-size: 18px;
+  font-weight: 500;
+  color: #222;
+}
+
+.week-forecast {
+  background: #edf0fb;
+  border-radius: 20px;
+  padding: 1.3rem;
+  margin-top: 100px;
+}
+
+.week {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.day {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+}
+
+.day img {
+  width: 40px;
+  height: 40px;
+}
+
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .unit-toggle {
+    align-self: flex-end;
+  }
+}
